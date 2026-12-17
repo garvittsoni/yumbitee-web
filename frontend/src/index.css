@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  background-color: #faf7f2;
+  color: #111111;
+}
+
+@keyframes floatSnack {
+  0% {
+    transform: translateY(0px) translateX(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-24px) translateX(10px) rotate(8deg);
+  }
+  100% {
+    transform: translateY(0px) translateX(0px) rotate(0deg);
+  }
+}
+
+.animate-float-snack {
+  animation: floatSnack var(--duration, 6s) ease-in-out var(--delay, 0s) infinite;
+  will-change: transform;
+}
+
+@keyframes chocoFall {
+  0% {
+    transform: translateY(-15vh) scaleY(0.8);
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  85% {
+    opacity: 0.95;
+  }
+  100% {
+    transform: translateY(115vh) scaleY(1.25);
+    opacity: 0;
+  }
+}
+
+.animate-choco-fall {
+  animation: chocoFall var(--fall-duration, 2.5s) cubic-bezier(0.25, 0.46, 0.45, 0.94) var(--fall-delay, 0s) forwards;
+  will-change: transform, opacity;
+}
+
+@keyframes biteRain {
+  0% {
+    transform: translateY(-18vh) rotate(var(--start-rot, -12deg)) scale(0.9);
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  85% {
+    opacity: 0.95;
+  }
+  100% {
+    transform: translateY(115vh) rotate(var(--end-rot, 18deg)) scale(1.05);
+    opacity: 0;
+  }
+}
+
+.animate-bite-rain {
+  animation: biteRain var(--fall-duration, 2.8s) cubic-bezier(0.25, 0.46, 0.45, 0.94) var(--fall-delay, 0s) forwards;
+  will-change: transform, opacity;
+}
+@keyframes heroChocoSplash {
+  0% {
+    transform: translateY(-10px) translateX(0px) scale(1);
+  }
+  50% {
+    transform: translateY(14px) translateX(-10px) scale(1.03);
+  }
+  100% {
+    transform: translateY(-10px) translateX(0px) scale(1);
+  }
+}
+
+.animate-hero-choco-splash {
+  animation: heroChocoSplash 7s ease-in-out infinite;
+  will-change: transform;
+}
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', system-ui, sans-serif;
+    color: #111827;
+    background-color: #fffdf9;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    letter-spacing: -0.02em;
+  }
+}
