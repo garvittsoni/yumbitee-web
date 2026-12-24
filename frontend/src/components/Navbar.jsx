@@ -41,7 +41,7 @@ export default function Navbar() {
         {/* Brand Logo */}
         <a href="#" className="flex items-center shrink-0 transition-transform duration-300 ease-out">
           <img
-            src="/logo.png.png"
+            src="https://res.cloudinary.com/dn0pwidh2/image/upload/v1798090903/logo.png_kuas5u.png"
             alt="Yumbitee Logo"
             className="h-16 sm:h-28 w-auto max-w-none object-contain scale-[2.1] origin-left"
           />

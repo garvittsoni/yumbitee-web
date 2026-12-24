@@ -10,7 +10,7 @@ export default function Hero() {
         className="pointer-events-none absolute inset-0 z-0 overflow-hidden select-none"
       >
         <img
-          src="/chocolate-splashes.jpg"
+          src="https://res.cloudinary.com/dn0pwidh2/image/upload/v1798090893/chocolate-splashes_g2hrao.jpg"
           alt=""
           className="w-full h-full object-cover object-center opacity-25 sm:opacity-35 mix-blend-multiply animate-hero-choco-splash"
         />
@@ -55,7 +55,7 @@ export default function Hero() {
         <div className="relative flex justify-center items-center mt-2 lg:mt-0">
           <div className="w-48 h-48 sm:w-72 sm:h-72 bg-orange-300/25 rounded-full blur-3xl absolute pointer-events-none" />
           <img
-            src="/yumbitee-machine.jpg.png"
+            src="https://res.cloudinary.com/dn0pwidh2/image/upload/v1798090911/yumbitee-machine.jpg_mhtk7t.png"
             alt="Yumbitee Smart Vending Machine"
             className="relative z-10 w-full max-w-[270px] sm:max-w-sm lg:max-w-md max-h-[340px] sm:max-h-[460px] object-contain drop-shadow-xl select-none"
           />

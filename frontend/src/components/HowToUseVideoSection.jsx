@@ -56,7 +56,7 @@ export default function HowToUseVideoSection() {
                 </div>
               ) : (
                 <video
-                  src="/yumbitee-how-to-use..mp4"
+                  src="https://res.cloudinary.com/dn0pwidh2/video/upload/v1798090902/yumbitee-how-to-use._v6z956.mp4"
                   poster="/logo.png"
                   controls
                   playsInline
