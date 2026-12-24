@@ -8,7 +8,7 @@ dotenv.config();
 
 const app = express();
 const PORT = process.env.PORT || 5000;
-const MONGO_URI = process.env.MONGO_URI || 'mongodb+srv://garvitsoni:YOUR_PASSWORD@cluster0.dtjfgri.mongodb.net/yumbitee';
+const MONGO_URI = process.env.MONGO_URI || 'mongodb+srv://garvitsoni:garvitsoni2005@cluster0.dtjfgri.mongodb.net/yumbitee';
 
 // Middleware
 app.use(cors());
