@@ -46,7 +46,7 @@ export default function QueryForms() {
             : formData.message
       };
 
-      const res = await axios.post('/api/queries', payload);
+      const res = await axios.post('https://yumbitee-web-1.onrender.com/api/queries', payload);
       setStatus({
         loading: false,
         success: res.data.message || 'Submitted successfully!',
@@ -76,7 +76,7 @@ export default function QueryForms() {
     setFeedbackStatus({ loading: true, success: '', error: '' });
 
     try {
-      const res = await axios.post('/api/queries', {
+      const res = await axios.post('https://yumbitee-web-1.onrender.com/api/queries', {
         name: feedbackData.name,
         email: feedbackData.email,
         queryType: 'feedback',
